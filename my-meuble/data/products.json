@@ -1,0 +1,39 @@
+[
+  {
+    "id": "canape-angle-nordique",
+    "name": "Canapé d'angle modulable nordique en tissu",
+    "description": "Canapé d'angle sectionnel au design scandinave épuré. Tissu doux et résistant, assises profondes en mousse haute densité, structure bois massif. Configuration modulable pour s'adapter à votre salon. Le produit signature My Meuble.",
+    "price": 89900,
+    "image": "https://placehold.co/900x900/f2efe9/1a1a1a?text=Canape+d%27angle+nordique",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "Canapé",
+    "featured": true
+  },
+  {
+    "id": "table-basse-scandinave",
+    "name": "Table basse scandinave bois clair",
+    "description": "Table basse ronde en bois clair, lignes douces et pieds fuselés. Le complément naturel de votre canapé.",
+    "price": 12900,
+    "image": "https://placehold.co/900x900/e9e4db/1a1a1a?text=Table+basse",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "Table"
+  },
+  {
+    "id": "lampadaire-arc",
+    "name": "Lampadaire arc minimaliste",
+    "description": "Lampadaire en arc, métal noir mat et abat-jour tissu. Éclairage doux au-dessus de votre coin lecture.",
+    "price": 9900,
+    "image": "https://placehold.co/900x900/ece8e1/1a1a1a?text=Lampadaire",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "Luminaire"
+  },
+  {
+    "id": "tapis-berbere",
+    "name": "Tapis style berbère écru",
+    "description": "Tapis à motifs géométriques discrets, fibres douces, 160 × 230 cm. Réchauffe le salon sans le surcharger.",
+    "price": 14900,
+    "image": "https://placehold.co/900x900/f0ece4/1a1a1a?text=Tapis",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "Déco"
+  }
+]
