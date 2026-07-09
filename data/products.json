@@ -1,0 +1,113 @@
+[
+  {
+    "id": "canape-angle-nordique",
+    "name": "Canapé d'angle en tissu beige Nordik",
+    "description": "Canapé d'angle sectionnel au design scandinave épuré. Tissu doux et résistant, assises profondes en mousse haute densité, structure bois massif. Configuration modulable pour s'adapter à votre salon.",
+    "price": 89900,
+    "oldPrice": 104900,
+    "image": "https://placehold.co/1000x750/ece5da/2b2b2b?text=Canape+d%27angle+Nordik",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "canape",
+    "categoryLabel": "Canapé",
+    "featured": true
+  },
+  {
+    "id": "table-basse-ovale",
+    "name": "Table basse ovale moderne Léna",
+    "description": "Table basse ovale au design contemporain : plateau aux courbes douces, piètement épuré. S'accorde parfaitement avec le canapé Nordik.",
+    "price": 19900,
+    "oldPrice": 24900,
+    "image": "https://placehold.co/800x800/e9e4db/2b2b2b?text=Table+basse+Lena",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "table",
+    "categoryLabel": "Table"
+  },
+  {
+    "id": "meuble-tv-bois",
+    "name": "Meuble TV en bois avec tiroirs Basile",
+    "description": "Meuble TV deux tiroirs, façades bois et structure métal noir. Passe-câbles intégrés, jusqu'à 65 pouces.",
+    "price": 32900,
+    "oldPrice": 38900,
+    "image": "https://placehold.co/800x800/e2dbcf/2b2b2b?text=Meuble+TV+Basile",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "rangement",
+    "categoryLabel": "Meuble TV"
+  },
+  {
+    "id": "fauteuil-nuage",
+    "name": "Fauteuil nuage en tissu bouclette Héloïse",
+    "description": "Fauteuil enveloppant en tissu bouclette écru, assise moelleuse. La pièce cocooning du salon.",
+    "price": 27900,
+    "oldPrice": 31900,
+    "image": "https://placehold.co/800x800/f0ebe3/2b2b2b?text=Fauteuil+Heloise",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "assise",
+    "categoryLabel": "Fauteuil"
+  },
+  {
+    "id": "chaise-scandinave-lot2",
+    "name": "Chaise scandinave tissu gris Malmö (lot de 2)",
+    "description": "Lot de 2 chaises au style scandinave, assise rembourrée et pieds en hêtre. Confortables au quotidien.",
+    "price": 13900,
+    "oldPrice": 15900,
+    "image": "https://placehold.co/800x800/e6e1d8/2b2b2b?text=Chaises+Malmo",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "assise",
+    "categoryLabel": "Chaise"
+  },
+  {
+    "id": "commode-bois",
+    "name": "Commode 3 tiroirs en bois Suzanne",
+    "description": "Commode trois tiroirs aux lignes douces, poignées laiton. Autant à sa place dans une chambre qu'une entrée.",
+    "price": 24900,
+    "oldPrice": 28900,
+    "image": "https://placehold.co/800x800/e0d8cb/2b2b2b?text=Commode+Suzanne",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "rangement",
+    "categoryLabel": "Commode"
+  },
+  {
+    "id": "lampadaire-arc",
+    "name": "Lampadaire arc minimaliste Orso",
+    "description": "Lampadaire en arc, métal noir mat et abat-jour tissu. Éclairage doux au-dessus du coin lecture.",
+    "price": 9900,
+    "oldPrice": 11900,
+    "image": "https://placehold.co/800x800/ece8e1/2b2b2b?text=Lampadaire+Orso",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "deco",
+    "categoryLabel": "Luminaire"
+  },
+  {
+    "id": "tapis-berbere",
+    "name": "Tapis style berbère écru Atlas",
+    "description": "Tapis à motifs géométriques discrets, fibres douces, 160 × 230 cm. Réchauffe le salon sans le surcharger.",
+    "price": 14900,
+    "oldPrice": 17900,
+    "image": "https://placehold.co/800x800/f0ece4/2b2b2b?text=Tapis+Atlas",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "deco",
+    "categoryLabel": "Déco"
+  },
+  {
+    "id": "miroir-organique",
+    "name": "Miroir organique bord doré Célia",
+    "description": "Miroir aux formes organiques, fin liseré doré. Agrandit visuellement la pièce, style contemporain.",
+    "price": 11900,
+    "oldPrice": 13900,
+    "image": "https://placehold.co/800x800/efe9df/2b2b2b?text=Miroir+Celia",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "deco",
+    "categoryLabel": "Miroir"
+  },
+  {
+    "id": "table-manger-bois",
+    "name": "Table à manger en bois massif Augustin",
+    "description": "Table à manger 6 personnes, plateau bois massif et piètement trapèze. La pièce centrale de la salle à manger.",
+    "price": 44900,
+    "oldPrice": 52900,
+    "image": "https://placehold.co/800x800/e4dccd/2b2b2b?text=Table+Augustin",
+    "cjVid": "REMPLACER_PAR_VID_CJ",
+    "category": "table",
+    "categoryLabel": "Table à manger"
+  }
+]
